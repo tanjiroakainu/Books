@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-frosted-ash via-ice-ash to-crystal-grey;
+  }
+}
+
+@layer components {
+  .glass-effect {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-lg;
+  }
+  
+  .glass-card {
+    @apply glass-effect rounded-xl p-6 hover:bg-white/80 transition-all duration-300;
+  }
+  
+  .frost-button {
+    @apply bg-gradient-to-r from-crystal-blue to-frost-blue text-white px-6 py-2 rounded-lg 
+           hover:from-frost-blue hover:to-crystal-blue transition-all duration-300 
+           shadow-md hover:shadow-lg backdrop-blur-sm;
+  }
+  
+  .ice-button {
+    @apply bg-white/80 backdrop-blur-sm border border-crystal-grey/30 text-glass-carbon 
+           px-6 py-2 rounded-lg hover:bg-white/90 transition-all duration-300 
+           shadow-sm hover:shadow-md;
+  }
+}
